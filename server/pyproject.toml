@@ -1,0 +1,28 @@
+[project]
+name = "spoolvane-mcp"
+version = "0.6.0"
+description = "Zero-disk MCP server and CLI for streaming user-picked Google Photos videos to YouTube Studio as private drafts via Cloud Run."
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "SpoolVane Contributors", email = "contributors@users.noreply.github.com" },
+]
+keywords = ["mcp", "youtube-studio", "google-photos-picker", "cloud-run", "streaming"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/crispvane-labs/spoolvane"
+Repository = "https://github.com/crispvane-labs/spoolvane"
+Issues = "https://github.com/crispvane-labs/spoolvane/issues"
+
+[project.scripts]
+spoolvane-mcp = "spoolvane_mcp.server:main"
+spoolvane-cli = "spoolvane_mcp.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

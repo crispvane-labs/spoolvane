@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="SpoolVane logo">
+  <defs>
+    <linearGradient id="sv-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% baked outer margin (26px inset on 256x256) -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="#0F172A"/>
+  <rect x="30" y="30" width="196" height="196" rx="40" fill="none" stroke="url(#sv-grad)" stroke-width="6"/>
+  <!-- Left film/cloud spool ring -->
+  <circle cx="96" cy="128" r="34" fill="none" stroke="#38BDF8" stroke-width="10"/>
+  <circle cx="96" cy="128" r="10" fill="#38BDF8"/>
+  <!-- Directional vane / play stream arrow -->
+  <path d="M116 96 L186 128 L116 160 L132 128 Z" fill="url(#sv-grad)"/>
+</svg>

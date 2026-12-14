@@ -1,0 +1,31 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets, OAuth credentials & runtime state (NEVER commit)
+.env
+.env.*
+*client_secret*.json
+*oauth_token*.json
+*credentials*.json
+*service_account*.json
+*.pem
+*.key
+*.p8
+*.jks
+plugin_data/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~

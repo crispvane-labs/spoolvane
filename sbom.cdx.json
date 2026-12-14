@@ -1,0 +1,22 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "spoolvane",
+      "version": "0.6.0",
+      "description": "Zero-PII Antigravity plugin, MCP server, and Cloud Run video relay for streaming user-picked Google Photos videos to YouTube Studio as private drafts.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": []
+}

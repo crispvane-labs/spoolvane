@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "spoolvane": {
+      "command": "python3",
+      "args": [
+        "-B",
+        "-m",
+        "spoolvane_mcp.server"
+      ],
+      "env": {
+        "PYTHONPATH": "${PLUGIN_ROOT}/server/src"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "spoolvane",
+  "displayName": "SpoolVane — Cloud Video Relay",
+  "version": "0.6.0",
+  "description": "Stream user-selected cloud videos directly into YouTube Studio as private drafts with metadata, video chapters, tags, and custom thumbnails—with zero local disk video storage.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a SpoolVane readiness check on my OAuth credentials and Cloud Run relay configuration",
+    "Guide me through configuring OAuth 2.0 and my private Cloud Run video relay for SpoolVane",
+    "Transfer my selected cloud videos to YouTube Studio as private drafts and return the edit links"
+  ],
+  "author": {
+    "name": "CrispVane Labs",
+    "url": "https://github.com/crispvane-labs"
+  },
+  "homepage": "https://github.com/crispvane-labs/spoolvane",
+  "repository": "https://github.com/crispvane-labs/spoolvane"
+}
