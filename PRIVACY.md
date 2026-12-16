@@ -31,3 +31,4 @@ SpoolVane's use and transfer of information received from Google APIs adheres to
 ## Official Website & Legal Documentation
 
 - **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
+- **Privacy Policy:** [https://www.crispvanelabs.com/spoolvane-privacy](https://www.crispvanelabs.com/spoolvane-privacy)
