@@ -85,3 +85,7 @@ PYTHONPATH="./server/src" python3 -B -m unittest discover -s "./server/tests" -v
 - Security: [SECURITY.md](./SECURITY.md)
 - Trademarks: [TRADEMARK_NOTICE.md](./TRADEMARK_NOTICE.md)
 - Third-Party Notices: [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)

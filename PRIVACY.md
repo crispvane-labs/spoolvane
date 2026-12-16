@@ -27,3 +27,7 @@ SpoolVane's use and transfer of information received from Google APIs adheres to
 
 - **Australia (Privacy Act 1988 & APPs, Dec 2026 baseline):** No automated decision-making (APP 1.7–1.9) affecting user rights or personal data retention occurs; all actions are explicitly initiated by the authenticated user.
 - **GDPR / UK GDPR / CCPA:** Because the user acts as sole controller running SpoolVane against their own Google Cloud project with zero third-party data processor storage, full access, erasure, and revocation remain under the user's direct local control.
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
